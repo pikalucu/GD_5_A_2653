@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
-import AuthFormWrapper from '../../components/';
+import AuthFromWrapper from '../../components/AuthFromWrapper';
 import SocialAuth from '../../components/SocialAuth';
 import { toast } from 'react-toastify';
 
@@ -41,7 +41,7 @@ router.push('/auth/login');
 };
 
 return ( 
-    <AuthFormWrapper title="Register"> 
+    <AuthFromWrapper title="Register"> 
         <form onSubmit={handleSubmit(onSubmit)} className="space-y-5 w-full">
 
     <div className="space-y-2">
@@ -132,8 +132,6 @@ return (
 <p className="mt-6 text-center text-sm text-gray-600">
   Sudah punya akun? <Link href="/auth/login" className="text-blue-600 hover:text-blue-800 font-semibold">Login</Link>
 </p>
-</AuthFormWrapper>
+</AuthFromWrapper>
     );
 };
-
-export default RegisterPage;
